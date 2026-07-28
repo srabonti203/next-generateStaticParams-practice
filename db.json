@@ -1,0 +1,224 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Bluetooth Headphones",
+      "category": "Electronics",
+      "brand": "Sony",
+      "price": 10,
+      "stock": 35,
+      "rating": 4.7,
+      "description": "Noise-cancelling over-ear wireless headphones with 30-hour battery life.",
+      "image": "https://picsum.photos/300/300?random=1"
+    },
+    {
+      "id": 2,
+      "name": "Gaming Mouse",
+      "category": "Electronics",
+      "brand": "Logitech",
+      "price": 49.99,
+      "stock": 50,
+      "rating": 4.6,
+      "description": "RGB gaming mouse with programmable buttons.",
+      "image": "https://picsum.photos/300/300?random=2"
+    },
+    {
+      "id": 3,
+      "name": "Mechanical Keyboard",
+      "category": "Electronics",
+      "brand": "Keychron",
+      "price": 79.99,
+      "stock": 28,
+      "rating": 4.8,
+      "description": "Hot-swappable mechanical keyboard with RGB lighting.",
+      "image": "https://picsum.photos/300/300?random=3"
+    },
+    {
+      "id": 4,
+      "name": "Smart Watch",
+      "category": "Electronics",
+      "brand": "Samsung",
+      "price": 199.99,
+      "stock": 18,
+      "rating": 4.5,
+      "description": "Fitness tracking smartwatch with AMOLED display.",
+      "image": "https://picsum.photos/300/300?random=4"
+    },
+    {
+      "id": 5,
+      "name": "Men's Casual T-Shirt",
+      "category": "Fashion",
+      "brand": "H&M",
+      "price": 19.99,
+      "stock": 80,
+      "rating": 4.3,
+      "description": "100% cotton comfortable everyday t-shirt.",
+      "image": "https://picsum.photos/300/300?random=5"
+    },
+    {
+      "id": 6,
+      "name": "Women's Denim Jacket",
+      "category": "Fashion",
+      "brand": "Levi's",
+      "price": 69.99,
+      "stock": 22,
+      "rating": 4.7,
+      "description": "Classic blue denim jacket for all seasons.",
+      "image": "https://picsum.photos/300/300?random=6"
+    },
+    {
+      "id": 7,
+      "name": "Running Shoes",
+      "category": "Fashion",
+      "brand": "Nike",
+      "price": 99.99,
+      "stock": 40,
+      "rating": 4.8,
+      "description": "Lightweight running shoes with breathable mesh.",
+      "image": "https://picsum.photos/300/300?random=7"
+    },
+    {
+      "id": 8,
+      "name": "Leather Wallet",
+      "category": "Fashion",
+      "brand": "Fossil",
+      "price": 39.99,
+      "stock": 60,
+      "rating": 4.4,
+      "description": "Premium genuine leather wallet with RFID protection.",
+      "image": "https://picsum.photos/300/300?random=8"
+    },
+    {
+      "id": 9,
+      "name": "Coffee Maker",
+      "category": "Home",
+      "brand": "Philips",
+      "price": 74.99,
+      "stock": 25,
+      "rating": 4.6,
+      "description": "Automatic drip coffee maker with timer.",
+      "image": "https://picsum.photos/300/300?random=9"
+    },
+    {
+      "id": 10,
+      "name": "Air Fryer",
+      "category": "Home",
+      "brand": "Ninja",
+      "price": 129.99,
+      "stock": 15,
+      "rating": 4.9,
+      "description": "5L air fryer for healthy cooking.",
+      "image": "https://picsum.photos/300/300?random=10"
+    },
+    {
+      "id": 11,
+      "name": "Vacuum Cleaner",
+      "category": "Home",
+      "brand": "Dyson",
+      "price": 299.99,
+      "stock": 10,
+      "rating": 4.8,
+      "description": "Cordless vacuum cleaner with powerful suction.",
+      "image": "https://picsum.photos/300/300?random=11"
+    },
+    {
+      "id": 12,
+      "name": "Desk Lamp",
+      "category": "Home",
+      "brand": "IKEA",
+      "price": 29.99,
+      "stock": 70,
+      "rating": 4.2,
+      "description": "LED desk lamp with adjustable brightness.",
+      "image": "https://picsum.photos/300/300?random=12"
+    },
+    {
+      "id": 13,
+      "name": "The Alchemist",
+      "category": "Books",
+      "brand": "HarperCollins",
+      "price": 14.99,
+      "stock": 100,
+      "rating": 4.8,
+      "description": "A bestselling inspirational novel by Paulo Coelho.",
+      "image": "https://picsum.photos/300/300?random=13"
+    },
+    {
+      "id": 14,
+      "name": "Atomic Habits",
+      "category": "Books",
+      "brand": "Penguin",
+      "price": 18.99,
+      "stock": 90,
+      "rating": 4.9,
+      "description": "Build good habits and break bad ones.",
+      "image": "https://picsum.photos/300/300?random=14"
+    },
+    {
+      "id": 15,
+      "name": "Backpack",
+      "category": "Accessories",
+      "brand": "American Tourister",
+      "price": 54.99,
+      "stock": 33,
+      "rating": 4.5,
+      "description": "Water-resistant backpack with laptop compartment.",
+      "image": "https://picsum.photos/300/300?random=15"
+    },
+    {
+      "id": 16,
+      "name": "Sunglasses",
+      "category": "Accessories",
+      "brand": "Ray-Ban",
+      "price": 149.99,
+      "stock": 17,
+      "rating": 4.8,
+      "description": "Classic polarized sunglasses.",
+      "image": "https://picsum.photos/300/300?random=16"
+    },
+    {
+      "id": 17,
+      "name": "Protein Powder",
+      "category": "Health",
+      "brand": "Optimum Nutrition",
+      "price": 59.99,
+      "stock": 26,
+      "rating": 4.7,
+      "description": "Whey protein for muscle recovery.",
+      "image": "https://picsum.photos/300/300?random=17"
+    },
+    {
+      "id": 18,
+      "name": "Yoga Mat",
+      "category": "Health",
+      "brand": "Adidas",
+      "price": 34.99,
+      "stock": 45,
+      "rating": 4.6,
+      "description": "Non-slip yoga mat for home workouts.",
+      "image": "https://picsum.photos/300/300?random=18"
+    },
+    {
+      "id": 19,
+      "name": "Basketball",
+      "category": "Sports",
+      "brand": "Spalding",
+      "price": 29.99,
+      "stock": 38,
+      "rating": 4.5,
+      "description": "Official size indoor/outdoor basketball.",
+      "image": "https://picsum.photos/300/300?random=19"
+    },
+    {
+      "id": 20,
+      "name": "Camping Tent",
+      "category": "Sports",
+      "brand": "Coleman",
+      "price": 159.99,
+      "stock": 12,
+      "rating": 4.8,
+      "description": "4-person waterproof camping tent.",
+      "image": "https://picsum.photos/300/300?random=20"
+    }
+  ]
+}
